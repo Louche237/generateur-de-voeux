@@ -1,46 +1,546 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0f19">
-  <title>Générateur de Vœux 2027</title>
-  <style>
-    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#f3f4f6;background:#0b0f19;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 75% 4%,#1d273b 0,transparent 42%),#0b0f19}button,input,textarea{font:inherit}button{cursor:pointer}.serif{font-family:Georgia,"Times New Roman",serif}.shell{width:min(1120px,calc(100% - 32px));margin:auto}.top{border-bottom:1px solid #ffffff18;background:#080b13aa}.top-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#f6d77b,#b88315);color:#10131a;font-size:21px}.brand h1{font-size:21px;margin:0;color:#f2d478}.brand p{margin:3px 0 0;color:#9ca3af;font-size:12px}.edition{border:1px solid #d5a92a55;background:#d5a92a14;color:#f6d77b;padding:8px 12px;border-radius:999px;font-size:12px}.main{padding:34px 0 40px}.layout{display:grid;grid-template-columns:minmax(300px, .86fr) minmax(360px,1.14fr);gap:30px;align-items:start}.panel{padding:24px;border:1px solid #ffffff18;border-radius:24px;background:#111827d9;box-shadow:0 20px 60px #0005}.panel h2{margin:0;font-size:18px}.intro{font-size:12px;color:#a1a1aa;margin:7px 0 0}.field{margin-top:22px}.field-label{display:block;color:#d1d5db;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px}.choices{display:flex;flex-wrap:wrap;gap:8px}.choice,.theme-choice{border:1px solid #ffffff1b;background:#090e18;color:#b8bec9;border-radius:11px;padding:9px 11px;font-size:12px;transition:.18s}.choice:hover,.theme-choice:hover{border-color:#e5c15888;color:#fff}.choice.selected,.theme-choice.selected{border-color:#e5c158;background:#b783171f;color:#ffe7a0}.theme-choice{display:flex;align-items:center;gap:8px}.swatch{width:18px;height:18px;border-radius:50%;border:1px solid #ffffff44}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.input-label{display:block;font-size:12px;color:#cbd0d9;margin-bottom:6px}.input{width:100%;border:1px solid #ffffff22;border-radius:10px;padding:10px 11px;color:#fff;background:#090e18;outline:0}.input:focus{border-color:#e5c158}.actions{display:flex;gap:10px;margin-top:22px}.action{border:0;border-radius:12px;padding:12px 14px;font-size:13px;font-weight:650}.primary{flex:1;background:linear-gradient(110deg,#f6d77b,#d99c1b);color:#161616}.secondary{background:#ffffff12;border:1px solid #ffffff20;color:#fff}.preview-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}.card{--bg1:#0b1120;--bg2:#172038;--fg:#fef3c7;--accent:#e5c158;position:relative;overflow:hidden;width:100%;max-width:640px;min-height:430px;padding:46px 48px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;border-radius:25px;border:1px solid color-mix(in srgb,var(--accent),transparent 50%);color:var(--fg);background:linear-gradient(135deg,var(--bg1),var(--bg2));box-shadow:0 24px 60px #0006}.card:before{content:"";position:absolute;inset:14px;border:1px solid color-mix(in srgb,var(--accent),transparent 68%);border-radius:16px;pointer-events:none}.gold{--bg1:#0b1120;--bg2:#172038;--fg:#fef3c7;--accent:#e5c158}.ivory{--bg1:#fdfbf7;--bg2:#ece2cb;--fg:#2c2416;--accent:#9a7428}.emerald{--bg1:#062c22;--bg2:#0a4233;--fg:#ecfdf5;--accent:#e8c668}.red{--bg1:#3b0a11;--bg2:#5c121d;--fg:#fff1f2;--accent:#f0cf7b}.card-content{position:relative;z-index:1}.badge{display:inline-block;padding:6px 13px;border:1px solid color-mix(in srgb,var(--accent),transparent 65%);border-radius:20px;color:var(--accent);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.year{font-size:64px;line-height:1;margin:13px 0 8px;color:var(--accent)}.salutation{font-size:19px;font-style:italic;margin:0}.message{font-size:15px;line-height:1.75;font-weight:350;margin:28px 4px 8px;outline:0;border-radius:8px}.message:focus{box-shadow:0 0 0 1px #e5c15888}.custom{color:var(--accent);font-size:13px;font-style:italic;margin:8px 0 0}.signature{position:relative;z-index:1;border-top:1px solid color-mix(in srgb,var(--accent),transparent 65%);padding-top:15px}.signature small{display:block;opacity:.65;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:5px}.signature strong{font-size:23px;color:var(--accent)}.hint{color:#9ca3af;font-size:12px;text-align:center;margin:0}.share{width:100%;max-width:640px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.share button{border:1px solid #ffffff20;border-radius:12px;padding:11px 6px;background:#111827;color:#eee;font-size:12px}.share button:hover{background:#1d273b}.footer{text-align:center;border-top:1px solid #ffffff18;padding:18px;color:#6b7280;font-size:11px}.toast{position:fixed;right:20px;bottom:20px;z-index:4;padding:12px 16px;border:1px solid #d5a92a66;border-radius:12px;background:#111827;color:#ffe7a0;box-shadow:0 12px 36px #0007;opacity:0;transform:translateY(12px);transition:.2s;pointer-events:none}.toast.visible{opacity:1;transform:none}@media(max-width:850px){.layout{grid-template-columns:1fr}.preview-wrap{grid-row:1}.panel{grid-row:2}.main{padding-top:22px}}@media(max-width:520px){.shell{width:min(100% - 22px,1120px)}.top-inner{padding:12px 0;align-items:flex-start;flex-direction:column}.edition{font-size:11px}.panel{padding:18px}.card{min-height:390px;padding:38px 23px}.year{font-size:56px}.inputs{grid-template-columns:1fr}.share{grid-template-columns:repeat(2,1fr)}.actions{flex-direction:column}}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Vœux 2027 — Sur-Mesure & Élégant</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+:root{--table:#e3e6ee;--paper:#fff;--ink:#1c2348;--soft:#5b6180;--line:#cdd1de;--cobalt:#2c3fb0}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--table);color:var(--ink)}
+.serif{font-family:'Bodoni Moda',Didot,serif}
+.wrap{max-width:74rem;margin:auto;padding:1.5rem}
+.top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;border-bottom:1px solid var(--ink);padding-bottom:1rem}
+.top h1{font-size:2rem;font-weight:700}.top p,.hint{color:var(--soft);font-size:.875rem}
+.studio{display:grid;gap:2.5rem;padding-top:2rem}
+@media(min-width:960px){.studio{grid-template-columns:25rem 1fr}.preview{position:sticky;top:1.5rem}}
+@media(max-width:959px){.preview{order:-1}}
+.panel{background:var(--paper);padding:1.75rem;border-radius:6px;display:grid;gap:1.6rem;align-self:start}
+.panel h2{font-size:1rem;font-weight:600;margin-bottom:.65rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+body .chip{border:1px solid var(--line);border-radius:99px;padding:.45rem .9rem;font-size:.875rem;display:flex;align-items:center;gap:.5rem}
+body .chip:hover{border-color:var(--ink)}
+body .chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.dot{width:1rem;height:1rem;border-radius:50%;box-shadow:0 0 0 1px #fff8}
+.field label{display:block;font-size:.85rem;color:var(--soft)}
+.field input{width:100%;border:0;border-bottom:1px solid var(--line);padding:.45rem 0;background:none;color:var(--ink)}
+.field input:focus{outline:0;border-bottom:2px solid var(--cobalt)}
+body .btn{border:1px solid var(--ink);border-radius:4px;padding:.75rem 1rem;font-weight:600;font-size:.9rem}
+body .btn:hover{background:#1c234812}
+body .btn.main{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+body .btn.main:hover{filter:brightness(1.12)}
+button:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+.preview{align-self:start;display:grid;gap:1rem;justify-items:center}
+.card{position:relative;width:100%;max-width:31rem;min-height:42rem;padding:5rem 2.75rem 2.75rem;display:flex;flex-direction:column;justify-content:space-between;text-align:center;border-radius:3px;box-shadow:0 1px 2px #1c234833,0 30px 50px -25px #1c234899;transition:background .4s,color .4s}
+.card::before,.card::after{content:"";position:absolute;inset:1rem;border:1px solid var(--a);border-radius:20rem 20rem 2px 2px;pointer-events:none}
+.card::after{inset:1.4rem;opacity:.45}
+.theme-gold-midnight{--a:#e3c270;background:#131a3a;color:#f7efd9}
+.theme-champagne-ivory{--a:#85631d;background:#fbf7ec;color:#2c2416}
+.theme-emerald-festive{--a:#e8c668;background:#0b4535;color:#eefaf4}
+.theme-velvet-red{--a:#f0cf7b;background:#6b1322;color:#fff1f2}
+.accent-text{color:var(--a)}
+.year{font-size:clamp(5rem,20vw,7.5rem);line-height:1;font-weight:500;color:var(--a)}
+.message{font-size:1.1rem;line-height:1.7;padding:.5rem;border-radius:4px}
+.message:focus{outline:1px dashed var(--a)}
+.share{display:grid;grid-template-columns:repeat(auto-fit,minmax(7rem,1fr));gap:.5rem;width:100%;max-width:31rem}
+#loadingOverlay{background:#0009;color:#fff}
+@media(max-width:480px){.card{padding:4.5rem 2rem 2.25rem}.wrap{padding:1rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-  <header class="top"><div class="shell top-inner"><div class="brand"><div class="brand-mark" aria-hidden="true">✦</div><div><h1 class="serif">Vœux 2027</h1><p>Atelier de cartes &amp; messages sur-mesure</p></div></div><div class="edition">✧ Édition spéciale Nouvel An 2027</div></div></header>
-  <main class="shell main"><div class="layout">
-    <section class="panel" aria-labelledby="controls-title"><h2 id="controls-title">Personnalisez vos vœux</h2><p class="intro">Choisissez votre destinataire, votre ton et le style de votre carte.</p>
-      <div class="field"><span class="field-label">1. Pour qui ?</span><div class="choices" id="recipients"><button class="choice selected" data-recipient="Famille">Famille</button><button class="choice" data-recipient="Amis">Amis</button><button class="choice" data-recipient="Collègues">Collègues</button><button class="choice" data-recipient="Clients">Clients</button><button class="choice" data-recipient="Amour">Amour</button></div></div>
-      <div class="field"><span class="field-label">2. Quel ton ?</span><div class="choices" id="tones"><button class="choice selected" data-tone="Chaleureux">Chaleureux</button><button class="choice" data-tone="Professionnel">Professionnel</button><button class="choice" data-tone="Humoristique">Humoristique</button><button class="choice" data-tone="Poétique">Poétique</button><button class="choice" data-tone="Court">Court &amp; simple</button></div></div>
-      <div class="field inputs"><label><span class="input-label">Nom du destinataire</span><input id="recipientName" class="input" placeholder="Ex. Marie, l’équipe…" autocomplete="name"></label><label><span class="input-label">Votre nom</span><input id="senderName" class="input" placeholder="Ex. Paul, la direction…"></label></div>
-      <div class="field"><label><span class="input-label">Mot ou souhait personnalisé (optionnel)</span><input id="customWish" class="input" placeholder="Ex. Bon courage pour ton nouveau projet !"></label></div>
-      <div class="field"><span class="field-label">3. Thème de la carte</span><div class="choices" id="themes"><button class="theme-choice selected" data-theme="gold"><span class="swatch" style="background:linear-gradient(135deg,#0b1120,#d4af37)"></span>Or &amp; minuit</button><button class="theme-choice" data-theme="ivory"><span class="swatch" style="background:linear-gradient(135deg,#fdfbf7,#c5a059)"></span>Champagne</button><button class="theme-choice" data-theme="emerald"><span class="swatch" style="background:linear-gradient(135deg,#064e3b,#e8c668)"></span>Émeraude</button><button class="theme-choice" data-theme="red"><span class="swatch" style="background:linear-gradient(135deg,#5c121d,#f0cf7b)"></span>Velours</button></div></div>
-      <div class="actions"><button class="action primary" id="generate">✦ Générer un vœu</button><button class="action secondary" id="variant">↻ Autre variante</button></div>
-    </section>
-    <section class="preview-wrap" aria-label="Aperçu de la carte"><article id="card" class="card gold"><div class="card-content"><span class="badge">Meilleurs vœux</span><h2 class="year serif">2027</h2><p id="salutation" class="salutation serif">Chère Famille,</p><p id="message" class="message" contenteditable="true" spellcheck="true" title="Cliquez pour modifier le texte">Que cette nouvelle année 2027 illumine votre foyer de joie, de santé et de sérénité. Merci pour les précieux moments partagés en 2026 ; vivement ceux que nous allons créer ensemble !</p><p id="customPreview" class="custom"></p></div><div class="signature"><small>Avec toute mon affection</small><strong id="signature" class="serif">Votre famille</strong></div></article><p class="hint">Astuce : cliquez directement sur le texte de la carte pour le modifier.</p><div class="share"><button id="copy">Copier</button><button id="whatsapp">WhatsApp</button><button id="email">E-mail</button><button id="download">Image PNG</button></div></section>
-  </div></main>
-  <footer class="footer">Générateur de Vœux 2027 · Créez, personnalisez et partagez la magie du Nouvel An.</footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script>
-    const state={recipient:'Famille',tone:'Chaleureux',theme:'gold',recipientName:'',senderName:'',customWish:'',variant:0};
-    const templates={
-      Famille:{Chaleureux:['Que cette nouvelle année 2027 illumine votre foyer de joie, de santé et de sérénité. Merci pour les précieux moments partagés en 2026 ; vivement ceux que nous allons créer ensemble !','En ce début d’année, je vous souhaite tout le bonheur du monde, des rires en abondance et une santé de fer. Rien n’est plus précieux que notre famille.'],Professionnel:['Je vous adresse mes vœux les plus sincères pour 2027. Que cette année soit synonyme d’épanouissement, d’équilibre et de réussite dans tous vos projets.'],Humoristique:['Bonne année 2027 ! Promis, cette fois on tient nos bonnes résolutions… au moins jusqu’au 3 janvier !','En 2027, je vous souhaite un compte en banque aussi généreux que nos repas de fête et beaucoup de rires en famille.'],Poétique:['Comme une page blanche aux reflets d’or, 2027 s’ouvre devant nous. Puissions-nous y écrire ensemble des chapitres de tendresse, de paix et de rêves accomplis.'],Court:['Très belle et heureuse année 2027 à toute la famille ! Santé, amour et bonheur.']},Amis:{Chaleureux:['Bonne année 2027 ! Merci d’être une personne aussi géniale dans ma vie. Je te souhaite une année remplie de fous rires, de voyages et de beaux souvenirs.'],Professionnel:['Meilleurs vœux pour 2027 ! Je te souhaite une belle réussite dans tous tes projets personnels et professionnels.'],Humoristique:['Bonne année 2027 ! On ne change pas une équipe qui gagne… et qui vieillit avec autant de style. À nos prochaines bêtises !'],Poétique:['Que 2027 soit une mélodie douce et vibrante, rythmée par nos éclats de rire et de nouvelles découvertes.'],Court:['Bonne année 2027 ! Que cette année soit incroyable pour toi.']},Collègues:{Chaleureux:['C’est un réel plaisir de collaborer avec vous ! Je vous souhaite une excellente année 2027, riche en projets passionnants, en santé et en réussites partagées.'],Professionnel:['À l’occasion de cette nouvelle année, je vous adresse mes vœux les plus sincères de santé, de prospérité et de pleine réussite dans vos projets.'],Humoristique:['Bonne année 2027 ! Je vous souhaite des réunions qui auraient pu être des e-mails, transformées en cafés sympas, et zéro bug le vendredi soir !'],Poétique:['Que 2027 ouvre de nouveaux horizons d’audace, d’excellence et de succès partagé.'],Court:['Excellente année 2027 ! Santé, réussite et belles collaborations à venir.']},Clients:{Chaleureux:['Un immense merci pour votre confiance tout au long de 2026. Nous vous souhaitons une merveilleuse année 2027 pleine de joie, de santé et de belles réussites !'],Professionnel:['Nous vous remercions chaleureusement pour votre confiance. Recevez nos meilleurs vœux de santé, de prospérité et de succès pour 2027.'],Humoristique:['Merci d’être des clients en or ! Que 2027 soit aussi fluide et agréable que nos échanges.'],Poétique:['Votre confiance donne des ailes à nos ambitions. Que 2027 soit une année lumineuse, portée par l’innovation et l’accomplissement.'],Court:['Merci pour votre confiance ! Meilleurs vœux de réussite et de bonheur pour 2027.']},Amour:{Chaleureux:['Chaque jour passé à tes côtés est un cadeau. Merci pour cette merveilleuse année ; j’ai tellement hâte de vivre les aventures que 2027 nous réserve ensemble.'],Professionnel:['Pour 2027, je te souhaite de tout cœur la réussite de tout ce que tu entreprends. Je serai toujours là pour t’encourager.'],Humoristique:['Bonne année 2027 ! Merci de me supporter encore une année… et promis, j’essaierai de te laisser la moitié de la couette !'],Poétique:['Dans le grand livre du temps, tu es mon plus beau chapitre. Que 2027 nous écrive de nouveaux poèmes faits de rires, de voyages et de tendresse.'],Court:['Bonne année 2027 mon amour. Je t’aime aujourd’hui et pour toutes les années à venir.']}};
-    const signatures={Famille:'Votre famille',Amis:'Ton ami(e)',Collègues:'Bien cordialement',Clients:'Toute l’équipe',Amour:'Avec tout mon amour'};
-    const $=id=>document.getElementById(id);let toastTimer;
-    function notify(text){const t=$('toast');t.textContent=text;t.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('visible'),2400)}
-    function preview(){const salutation=state.recipient==='Amour'?'Mon amour':state.recipient==='Amis'?'Cher(e) ami(e)':state.recipient==='Famille'?'Chère Famille':state.recipient==='Clients'?'Chers clients':'Chers collègues';$('salutation').textContent=state.recipientName.trim()?`${state.recipient==='Amour'?'Mon amour':'Bonjour'} ${state.recipientName.trim()},`:`${salutation},`;$('signature').textContent=state.senderName.trim()||signatures[state.recipient];$('customPreview').textContent=state.customWish.trim()?`« ${state.customWish.trim()} »`:'';$('card').className=`card ${state.theme}`}
-    function makeVariant(next=false){const list=templates[state.recipient]?.[state.tone]||templates.Famille.Chaleureux;state.variant=next?(state.variant+1)%list.length:0;$('message').textContent=list[state.variant]}
-    function bindGroup(id,attribute,key){document.querySelectorAll(`#${id} button`).forEach(button=>button.addEventListener('click',()=>{state[key]=button.dataset[attribute];document.querySelectorAll(`#${id} button`).forEach(item=>item.classList.toggle('selected',item===button));if(key==='recipient'){preview();makeVariant()}else if(key==='tone')makeVariant();else preview()}))}
-    bindGroup('recipients','recipient','recipient');bindGroup('tones','tone','tone');bindGroup('themes','theme','theme');
-    [['recipientName','recipientName'],['senderName','senderName'],['customWish','customWish']].forEach(([id,key])=>$(id).addEventListener('input',event=>{state[key]=event.target.value;preview()}));
-    $('generate').addEventListener('click',()=>{makeVariant(true);notify('Un nouveau message a été créé.')});$('variant').addEventListener('click',()=>{makeVariant(true);notify('Autre variante appliquée.')});
-    function fullText(){return `✨ Meilleurs Vœux 2027 ✨\n\n${$('salutation').textContent}\n\n${$('message').textContent.trim()}${$('customPreview').textContent?'\n'+$('customPreview').textContent:''}\n\n— ${$('signature').textContent}`}
-    $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(fullText());notify('Message copié !')}catch{const area=document.createElement('textarea');area.value=fullText();document.body.append(area);area.select();const copied=document.execCommand('copy');area.remove();notify(copied?'Message copié !':'Copie impossible dans ce navigateur.')}});
-    $('whatsapp').addEventListener('click',()=>window.open(`https://wa.me/?text=${encodeURIComponent(fullText())}`,'_blank','noopener,noreferrer'));$('email').addEventListener('click',()=>{location.href=`mailto:?subject=${encodeURIComponent('✨ Mes meilleurs vœux pour 2027 !')}&body=${encodeURIComponent(fullText())}`});
-    $('download').addEventListener('click',()=>{const c=document.createElement('canvas'),ctx=c.getContext('2d');c.width=1200;c.height=800;const styles=getComputedStyle($('card')),bg=styles.getPropertyValue('--bg1').trim(),fg=styles.getPropertyValue('--fg').trim(),accent=styles.getPropertyValue('--accent').trim();const gradient=ctx.createLinearGradient(0,0,1200,800);gradient.addColorStop(0,bg);gradient.addColorStop(1,styles.getPropertyValue('--bg2').trim());ctx.fillStyle=gradient;ctx.fillRect(0,0,1200,800);ctx.strokeStyle=accent+'88';ctx.lineWidth=2;ctx.strokeRect(45,45,1110,710);ctx.textAlign='center';ctx.fillStyle=accent;ctx.font='bold 24px Georgia';ctx.fillText('MEILLEURS VŒUX',600,125);ctx.font='bold 112px Georgia';ctx.fillText('2027',600,260);ctx.fillStyle=fg;ctx.font='italic 34px Georgia';ctx.fillText($('salutation').textContent,600,330);ctx.font='26px Arial';const words=$('message').textContent.trim().split(/\s+/);let lines=[],line='';for(const word of words){const test=line?`${line} ${word}`:word;if(ctx.measureText(test).width>900&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);lines.slice(0,5).forEach((text,index)=>ctx.fillText(text,600,410+index*42));ctx.fillStyle=accent;ctx.font='italic 22px Arial';if($('customPreview').textContent)ctx.fillText($('customPreview').textContent,600,650);ctx.fillStyle=fg;ctx.font='bold 32px Georgia';ctx.fillText($('signature').textContent,600,710);const link=document.createElement('a');link.download='voeux-2027.png';link.href=c.toDataURL('image/png');link.click();notify('Carte téléchargée en PNG.')});
-    preview();
-  </script>
+<div id="toast" role="status" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 transition-all duration-300 pointer-events-none"><div class="flex items-center gap-3 px-5 py-3 rounded" style="background:#1c2348;color:#fff"><i id="toastIcon"></i><span id="toastMessage"></span></div></div>
+<div class="wrap">
+<header class="top"><h1 class="serif">Vœux 2027</h1><p>Composez votre carte, puis envoyez-la.</p></header>
+<main class="studio">
+<section class="panel">
+<div><h2>Pour qui ?</h2><div id="recipientOptions" class="chips"><button type="button" data-value="Famille" class="option-btn chip">Famille</button><button type="button" data-value="Amis" class="option-btn chip">Amis</button><button type="button" data-value="Collègues/Partenaires" class="option-btn chip">Collègues</button><button type="button" data-value="Clients" class="option-btn chip">Clients</button><button type="button" data-value="Amour/Partenaire" class="option-btn chip">Amour / Partenaire</button></div></div>
+<div><h2>Sur quel ton ?</h2><div id="toneOptions" class="chips"><button type="button" data-value="Chaleureux" class="pill-btn chip">Chaleureux</button><button type="button" data-value="Professionnel" class="pill-btn chip">Professionnel</button><button type="button" data-value="Humoristique" class="pill-btn chip">Humoristique</button><button type="button" data-value="Inspirant/Poétique" class="pill-btn chip">Inspirant et Poétique</button><button type="button" data-value="Court & Simple" class="pill-btn chip">Court & Simple</button></div></div>
+<div class="grid grid-cols-2 gap-4"><div class="field"><label for="recipientName">Destinataire</label><input id="recipientName" type="text" placeholder="Marie"></div><div class="field"><label for="senderName">Votre nom</label><input id="senderName" type="text" placeholder="Paul"></div></div>
+<div class="field"><label for="customWish">Un mot en plus (facultatif)</label><input id="customWish" type="text" placeholder="Bon courage pour ton nouveau projet !"></div>
+<div><h2>Couleur de la carte</h2><div id="themeOptions" class="chips"><button type="button" data-theme="theme-gold-midnight" class="theme-btn chip"><span class="dot" style="background:#131a3a"></span>Or et minuit</button><button type="button" data-theme="theme-champagne-ivory" class="theme-btn chip"><span class="dot" style="background:#efe3c2"></span>Champagne</button><button type="button" data-theme="theme-emerald-festive" class="theme-btn chip"><span class="dot" style="background:#0b4535"></span>Émeraude</button><button type="button" data-theme="theme-velvet-red" class="theme-btn chip"><span class="dot" style="background:#6b1322"></span>Velours</button></div></div>
+<div class="grid gap-2"><button type="button" id="btnGenerateAI" class="btn main">Générer avec l’IA</button><button type="button" id="btnRegenerate" class="btn">Autre variante</button></div>
+</section>
+<section class="preview">
+<div id="greetingCard" class="theme-gold-midnight card">
+<div><p class="serif italic text-lg">Meilleurs vœux</p><h3 class="serif year">2027</h3></div>
+<div class="relative my-6">
+<div id="loadingOverlay" class="hidden absolute inset-0 flex items-center justify-center z-20 rounded">Rédaction en cours…</div>
+<p id="cardSalutation" class="serif italic text-2xl mb-3">Chère Famille,</p>
+<p id="cardMessage" contenteditable="true" spellcheck="true" class="message">Que cette nouvelle année 2027 illumine votre foyer de joie, de santé et de sérénité. Merci pour tous les précieux moments partagés en 2026 ; vivement ceux que nous allons créer ensemble !</p>
+<p id="cardCustomWish" class="mt-3 italic accent-text"></p>
+</div>
+<div><p class="text-sm opacity-70">Avec toute mon affection</p><p id="cardSignature" class="serif text-2xl accent-text">Votre famille</p></div>
+</div>
+<p class="hint">Cliquez sur le message pour le modifier.</p>
+<div class="share"><button type="button" id="btnCopy" class="btn">Copier</button><button type="button" id="btnWhatsApp" class="btn">WhatsApp</button><button type="button" id="btnEmail" class="btn">E-mail</button><button type="button" id="btnDownloadPNG" class="btn main">Image PNG</button></div>
+</section>
+</main></div>
+<canvas id="exportCanvas" width="1200" height="800" class="hidden"></canvas>
+
+    <script>
+        /* =====================================================================
+         * 1. ÉTAT DE L'APPLICATION & DONNÉES
+         * ===================================================================== */
+        const state = {
+            recipient: 'Famille',
+            tone: 'Chaleureux',
+            theme: 'theme-gold-midnight',
+            recipientName: '',
+            senderName: '',
+            customWish: '',
+            variantIndex: 0
+        };
+
+        // Bibliothèque riche de messages de secours (pour un fonctionnement 100% hors-ligne / instantané)
+        const wishTemplates = {
+            'Famille': {
+                'Chaleureux': [
+                    "Que cette nouvelle année 2027 illumine votre foyer de joie, de santé et de sérénité. Merci pour tous les précieux moments partagés en 2026 ; vivement ceux que nous allons créer ensemble !",
+                    "En ce début d'année 2027, je vous souhaite tout le bonheur du monde, des rires en abondance et une santé de fer. Rien n'est plus précieux que notre famille."
+                ],
+                'Professionnel': [
+                    "Je vous adresse mes vœux les plus sincères pour 2027. Que cette année soit synonyme d'épanouissement, d'équilibre et de pleine réussite dans tous vos projets.",
+                    "Bonne et heureuse année 2027 ! Je vous souhaite une année riche en accomplissements, en santé et en moments de fierté partagés."
+                ],
+                'Humoristique': [
+                    "Bonne année 2027 ! Promis, cette fois on tient nos bonnes résolutions... au moins jusqu'au 3 janvier ! Beaucoup de rires et de bons repas en famille cette année.",
+                    "En 2027, je vous souhaite un compte en banque aussi généreux que nos repas de fête, et zéro débat houleux à table. Très belle année à tous !"
+                ],
+                'Inspirant/Poétique': [
+                    "Comme une page blanche aux reflets d'or, 2027 s'ouvre devant nous. Puissions-nous y écrire ensemble des chapitres de tendresse, de paix et de rêves accomplis.",
+                    "Que l'étoile de 2027 veille sur chacun de vous et transforme chaque défi en une occasion de briller plus fort encore."
+                ],
+                'Court & Simple': [
+                    "Très belle et heureuse année 2027 à toute la famille ! Santé, amour et bonheur.",
+                    "Merveilleuse année 2027 ! Que la joie et la paix vous accompagnent chaque jour."
+                ]
+            },
+            'Amis': {
+                'Chaleureux': [
+                    "Bonne année 2027 ! Merci d'être une personne aussi géniale dans ma vie. Je te souhaite une année remplie de fous rires, de voyages et de beaux souvenirs.",
+                    "Que 2027 soit notre meilleure année ! Je te souhaite beaucoup d'amour, de réussites et des moments inoubliables entouré de ceux que tu aimes."
+                ],
+                'Professionnel': [
+                    "Meilleurs vœux pour cette nouvelle année 2027 ! Je te souhaite une réussite éclatante dans tous tes projets personnels et professionnels.",
+                    "Excellente année 2027 ! Que la santé, l'énergie et la prospérité soient au rendez-vous pour toi cette année."
+                ],
+                'Humoristique': [
+                    "Bonne année 2027 ! On ne change pas une équipe qui gagne... et qui continue de vieillir avec autant de style. À nos prochaines bêtises !",
+                    "En 2027, je te souhaite de ne plus jamais perdre tes clés, d'avoir un Wi-Fi infaillible et plein d'aventures folles !"
+                ],
+                'Inspirant/Poétique': [
+                    "L'amitié est le plus beau phare dans la nuit. En 2027, continuons d'éclairer nos chemins respectifs et d'oser tous nos rêves les plus grands.",
+                    "Que 2027 soit une mélodie douce et vibrante, rythmée par nos éclats de rire et de nouvelles découvertes."
+                ],
+                'Court & Simple': [
+                    "Bonne année 2027 ! Que cette année soit incroyable pour toi.",
+                    "Meilleurs vœux 2027 ! Santé, succès et plein de bons moments."
+                ]
+            },
+            'Collègues/Partenaires': {
+                'Chaleureux': [
+                    "C'est un réel plaisir de collaborer avec vous ! Je vous souhaite une excellente année 2027, riche en projets passionnants, en santé et en réussites partagées.",
+                    "Merci pour cette belle année de collaboration. Je vous adresse mes vœux les plus chaleureux pour 2027 : épanouissement, énergie et succès !"
+                ],
+                'Professionnel': [
+                    "À l'occasion de cette nouvelle année 2027, je vous adresse mes vœux les plus sincères de santé, de prospérité et de pleine réussite dans l'ensemble de vos projets.",
+                    "Toute ma gratitude pour votre confiance et votre engagement en 2026. Que 2027 soit une année d'innovations et de succès collectifs."
+                ],
+                'Humoristique': [
+                    "Bonne année 2027 ! Je vous souhaite des réunions qui auraient vraiment pu être des emails... transformées en cafés sympas, et zéro bug le vendredi soir !",
+                    "Que 2027 nous apporte des dossiers faciles, une machine à café toujours pleine et des succès retentissants !"
+                ],
+                'Inspirant/Poétique': [
+                    "Ensemble, nous avons tracé un beau chemin en 2026. Que 2027 ouvre de nouveaux horizons d'audace, d'excellence et de succès partagé.",
+                    "Chaque nouvelle année est une invitation à bâtir plus grand. Que 2027 inspire chacune de nos actions et illumine nos réussites."
+                ],
+                'Court & Simple': [
+                    "Excellente année 2027 ! Santé, réussite et belles collaborations à venir.",
+                    "Meilleurs vœux pour 2027 et merci pour votre précieuse collaboration."
+                ]
+            },
+            'Clients': {
+                'Chaleureux': [
+                    "Un immense merci pour votre confiance tout au long de l'année 2026. Nous vous souhaitons une merveilleuse année 2027 pleine de joie, de santé et de belles réussites !",
+                    "Votre fidélité est notre plus belle récompense. Toute l'équipe vous souhaite une très belle et heureuse année 2027 !"
+                ],
+                'Professionnel': [
+                    "Nous vous remercions chaleureusement pour votre confiance renouvelée en 2026. Recevez nos meilleurs vœux de santé, de prospérité et de succès pour cette nouvelle année 2027.",
+                    "En cette nouvelle année 2027, nous vous renouvelons tout notre engagement à vos côtés et vous souhaitons une année couronnée de succès."
+                ],
+                'Humoristique': [
+                    "En 2027, nous vous promettons de continuer à vous bichonner... sans jamais manquer de café ! Très belle et heureuse année à vous.",
+                    "Merci d'être des clients en or ! Que 2027 soit aussi fluide et agréable que nos échanges."
+                ],
+                'Inspirant/Poétique': [
+                    "Votre confiance donne des ailes à nos ambitions. Que 2027 soit pour vous une année lumineuse, portée par l'innovation et l'accomplissement.",
+                    "Bâtir ensemble est notre plus belle aventure. Que 2027 concrétise chacun de vos rêves et projets."
+                ],
+                'Court & Simple': [
+                    "Merci pour votre confiance ! Meilleurs vœux de réussite et de bonheur pour 2027.",
+                    "Excellente année 2027 à vous et à vos proches !"
+                ]
+            },
+            'Amour/Partenaire': {
+                'Chaleureux': [
+                    "Chaque jour passé à tes côtés est un cadeau. Merci pour cette merveilleuse année 2026 ; j'ai tellement hâte de vivre toutes les aventures que 2027 nous réserve ensemble.",
+                    "Bonne année 2027 mon amour ! Que cette nouvelle année renforce encore notre complicité et réalise tous nos plus beaux projets à deux."
+                ],
+                'Professionnel': [
+                    "Pour 2027, je te souhaite de tout cœur la réussite de tout ce que tu entreprends, et je serai toujours là pour t'encourager à chaque étape.",
+                    "Que 2027 t'apporte sérénité, succès et fierté dans tous tes défis. Je crois en toi chaque jour un peu plus."
+                ],
+                'Humoristique': [
+                    "Bonne année 2027 ! Merci de me supporter encore une année supplémentaire... et promis, j'essaierai de te laisser la moitié de la couette !",
+                    "En 2027, mon objectif principal reste de te faire rire et de voler tes frites. Je t'aime fort !"
+                ],
+                'Inspirant/Poétique': [
+                    "Dans le grand livre du temps, tu es mon plus beau chapitre. Que 2027 nous écrive de nouveaux poèmes faits de rires, de voyages et de tendresse infinie.",
+                    "Nos cœurs battent à l'unisson vers cette nouvelle étoile nommée 2027. Merci d'être ma lumière et mon refuge."
+                ],
+                'Court & Simple': [
+                    "Bonne année 2027 mon amour. Je t'aime aujourd'hui et pour toutes les années à venir.",
+                    "Merveilleuse année 2027 à nous deux !"
+                ]
+            }
+        };
+
+        const signatureLabels = {
+            'Famille': 'Votre famille',
+            'Amis': 'Ton ami(e)',
+            'Collègues/Partenaires': 'Bien cordialement',
+            'Clients': 'Toute l\'équipe',
+            'Amour/Partenaire': 'Avec tout mon amour'
+        };
+
+        /* =====================================================================
+         * 2. GESTION DES STYLES DES BOUTONS & SÉLECTIONS
+         * ===================================================================== */
+        function updateButtonStyles() {
+            document.querySelectorAll('.chip').forEach(btn => {
+                const on = btn.dataset.theme ? btn.dataset.theme === state.theme
+                    : btn.dataset.value === (btn.classList.contains('option-btn') ? state.recipient : state.tone);
+                btn.classList.toggle('active', on);
+                btn.setAttribute('aria-pressed', on);
+            });
+        }
+
+        function updateCardPreview() {
+            const card = document.getElementById('greetingCard');
+            card.className = `${state.theme} card`;
+
+            // Salutation
+            const salutationEl = document.getElementById('cardSalutation');
+            if (state.recipientName.trim()) {
+                const prefix = state.recipient === 'Amour/Partenaire' ? 'Mon amour, ' : 'Cher(e) ';
+                salutationEl.textContent = `${state.recipient === 'Amour/Partenaire' ? prefix : 'À toi, '}${state.recipientName.trim()},`;
+            } else {
+                const defaults = {
+                    'Famille': 'Chère Famille,',
+                    'Amis': 'Cher(e) Ami(e),',
+                    'Collègues/Partenaires': 'Chers Collègues & Partenaires,',
+                    'Clients': 'Chers Clients,',
+                    'Amour/Partenaire': 'Mon Amour,'
+                };
+                salutationEl.textContent = defaults[state.recipient] || 'Chers proches,';
+            }
+
+            // Mot personnalisé
+            const customWishEl = document.getElementById('cardCustomWish');
+            customWishEl.textContent = state.customWish.trim() ? `« ${state.customWish.trim()} »` : '';
+
+            // Signature
+            const sigEl = document.getElementById('cardSignature');
+            sigEl.textContent = state.senderName.trim() || signatureLabels[state.recipient] || 'Avec amitié';
+        }
+
+        function applyTemplateVariant(increment = false) {
+            const list = (wishTemplates[state.recipient] && wishTemplates[state.recipient][state.tone]) || wishTemplates['Famille']['Chaleureux'];
+            if (increment) {
+                state.variantIndex = (state.variantIndex + 1) % list.length;
+            } else {
+                state.variantIndex = 0;
+            }
+            document.getElementById('cardMessage').textContent = list[state.variantIndex];
+        }
+
+        /* =====================================================================
+         * 3. GÉNÉRATION INTELLIGENTE VIA GEMINI API (avec fallback instantané)
+         * ===================================================================== */
+        async function generateWithGemini() {
+            const overlay = document.getElementById('loadingOverlay');
+            const messageEl = document.getElementById('cardMessage');
+            overlay.classList.remove('hidden');
+
+            const systemPrompt = "Tu es un écrivain français élégant et créatif, spécialisé dans les vœux de fin d'année et du Nouvel An 2027. Rédige uniquement le corps du message (2 à 4 phrases maximum), sans guillemets, sans salutation d'ouverture ni signature de fin.";
+            const userQuery = `Rédige un vœu original et touchant pour le Nouvel An 2027.
+Destinataire : ${state.recipient} ${state.recipientName ? `(prénom/nom : ${state.recipientName})` : ''}
+Ton souhaité : ${state.tone}
+${state.customWish ? `Intègre subtilement ce souhait particulier : ${state.customWish}` : ''}
+${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: userQuery }] }],
+                        systemInstruction: { parts: [{ text: systemPrompt }] }
+                    })
+                });
+
+                if (!response.ok) throw new Error('API unavailable');
+                const result = await response.json();
+                const text = result?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+
+                if (text) {
+                    messageEl.textContent = text;
+                    showToast("Vœu unique généré avec l'IA !");
+                } else {
+                    throw new Error('Empty text');
+                }
+            } catch (err) {
+                // Fallback élégant vers nos variantes locales si pas de clé API / hors ligne
+                applyTemplateVariant(true);
+                showToast("Nouvelle variante élégante générée !", "fa-solid fa-sparkles");
+            } finally {
+                overlay.classList.add('hidden');
+            }
+        }
+
+        /* =====================================================================
+         * 4. COPIE, PARTAGE & EXPORT PNG (HTML5 CANVAS)
+         * ===================================================================== */
+        function getFullText() {
+            const salutation = document.getElementById('cardSalutation').textContent;
+            const message = document.getElementById('cardMessage').textContent.trim();
+            const custom = document.getElementById('cardCustomWish').textContent.trim();
+            const signature = document.getElementById('cardSignature').textContent;
+            return `✨ Meilleurs Vœux 2027 ✨\n\n${salutation}\n\n${message}${custom ? '\n' + custom : ''}\n\n— ${signature}`;
+        }
+
+        function copyText() {
+            const text = getFullText();
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                showToast("Message copié dans le presse-papiers !");
+            } catch (e) {
+                showToast("Impossible de copier automatiquement.", "fa-solid fa-circle-exclamation");
+            }
+            document.body.removeChild(temp);
+        }
+
+        function shareWhatsApp() {
+            const url = `https://wa.me/?text=${encodeURIComponent(getFullText())}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        function shareEmail() {
+            const subject = encodeURIComponent("✨ Mes meilleurs vœux pour 2027 !");
+            const body = encodeURIComponent(getFullText());
+            window.location.href = `mailto:?subject=${subject}&body=${body}`;
+        }
+
+        function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight) {
+            const words = text.split(' ');
+            let line = '';
+            const lines = [];
+            for (let n = 0; n < words.length; n++) {
+                const testLine = line + words[n] + ' ';
+                const metrics = ctx.measureText(testLine);
+                if (metrics.width > maxWidth && n > 0) {
+                    lines.push(line.trim());
+                    line = words[n] + ' ';
+                } else {
+                    line = testLine;
+                }
+            }
+            lines.push(line.trim());
+            const totalHeight = lines.length * lineHeight;
+            let currentY = y - totalHeight / 2;
+            for (let i = 0; i < lines.length; i++) {
+                ctx.fillText(lines[i], x, currentY);
+                currentY += lineHeight;
+            }
+        }
+
+        function downloadCardPNG() {
+            const canvas = document.getElementById('exportCanvas');
+            const ctx = canvas.getContext('2d');
+            const W = canvas.width;
+            const H = canvas.height;
+
+            // Palettes correspondantes aux thèmes
+            const palettes = {
+                'theme-gold-midnight': { bg1: '#0b1120', bg2: '#172038', text: '#fef3c7', accent: '#e5c158', border: 'rgba(229,193,88,0.45)' },
+                'theme-champagne-ivory': { bg1: '#fdfbf7', bg2: '#ece2cb', text: '#2c2416', accent: '#9a7428', border: 'rgba(154,116,40,0.4)' },
+                'theme-emerald-festive': { bg1: '#062c22', bg2: '#0a4233', text: '#ecfdf5', accent: '#e8c668', border: 'rgba(232,198,104,0.45)' },
+                'theme-velvet-red': { bg1: '#3b0a11', bg2: '#5c121d', text: '#fff1f2', accent: '#f0cf7b', border: 'rgba(240,207,123,0.45)' }
+            };
+            const p = palettes[state.theme] || palettes['theme-gold-midnight'];
+
+            // Fond dégradé
+            const grad = ctx.createLinearGradient(0, 0, W, H);
+            grad.addColorStop(0, p.bg1);
+            grad.addColorStop(1, p.bg2);
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, W, H);
+
+            // Cadre décoratif
+            ctx.strokeStyle = p.border;
+            ctx.lineWidth = 4;
+            ctx.strokeRect(42, 42, W - 84, H - 84);
+            ctx.lineWidth = 1.5;
+            ctx.strokeRect(56, 56, W - 112, H - 112);
+
+            // Petites étoiles décoratives
+            ctx.fillStyle = p.accent;
+            const stars = [[110, 110, 10], [W - 110, 110, 10], [110, H - 110, 8], [W - 110, H - 110, 8], [260, 140, 5], [W - 260, H - 140, 5]];
+            stars.forEach(([sx, sy, r]) => {
+                ctx.beginPath();
+                ctx.arc(sx, sy, r, 0, Math.PI * 2);
+                ctx.fill();
+            });
+
+            ctx.textAlign = 'center';
+
+            // Badge
+            ctx.fillStyle = p.accent;
+            ctx.font = '600 20px Figtree, sans-serif';
+            ctx.fillText('M E I L L E U R S   V Œ U X', W / 2, 130);
+
+            // Année 2027
+            ctx.font = 'bold 112px "Bodoni Moda", Georgia, serif';
+            ctx.fillText('2027', W / 2, 240);
+
+            // Salutation
+            ctx.fillStyle = p.text;
+            ctx.font = 'italic 34px "Bodoni Moda", Georgia, serif';
+            ctx.fillText(document.getElementById('cardSalutation').textContent, W / 2, 310);
+
+            // Message principal
+            ctx.font = '300 28px Figtree, sans-serif';
+            wrapCanvasText(ctx, document.getElementById('cardMessage').textContent.trim(), W / 2, 460, W - 260, 44);
+
+            // Mot personnalisé
+            const customWish = document.getElementById('cardCustomWish').textContent.trim();
+            if (customWish) {
+                ctx.fillStyle = p.accent;
+                ctx.font = 'italic 24px Figtree, sans-serif';
+                ctx.fillText(customWish, W / 2, 600);
+            }
+
+            // Signature
+            ctx.fillStyle = p.text;
+            ctx.globalAlpha = 0.7;
+            ctx.font = '500 18px Figtree, sans-serif';
+            ctx.fillText('AVEC TOUTE MON AFFECTION', W / 2, 665);
+            ctx.globalAlpha = 1;
+            ctx.fillStyle = p.accent;
+            ctx.font = '600 36px "Bodoni Moda", Georgia, serif';
+            ctx.fillText(document.getElementById('cardSignature').textContent, W / 2, 715);
+
+            // Téléchargement
+            const link = document.createElement('a');
+            link.download = `voeux-2027-${(state.recipientName || state.recipient).toLowerCase().replace(/[^a-z0-9]/g, '-')}.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+            showToast("Carte de vœux PNG téléchargée !");
+        }
+
+        /* =====================================================================
+         * 5. TOAST NOTIFICATION
+         * ===================================================================== */
+        let toastTimer;
+        function showToast(message, iconClass = "fa-solid fa-circle-check") {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = message;
+            document.getElementById('toastIcon').className = `${iconClass} text-amber-400 text-lg`;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        /* =====================================================================
+         * 7. INITIALISATION & ÉCOUTEURS D'ÉVÉNEMENTS
+         * ===================================================================== */
+        window.onload = function () {
+            updateButtonStyles();
+            updateCardPreview();
+
+            // Destinataire
+            document.querySelectorAll('#recipientOptions .option-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.recipient = btn.dataset.value;
+                    updateButtonStyles();
+                    updateCardPreview();
+                    applyTemplateVariant(false);
+                });
+            });
+
+            // Ton
+            document.querySelectorAll('#toneOptions .pill-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.tone = btn.dataset.value;
+                    updateButtonStyles();
+                    applyTemplateVariant(false);
+                });
+            });
+
+            // Thème
+            document.querySelectorAll('#themeOptions .theme-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.theme = btn.dataset.theme;
+                    updateButtonStyles();
+                    updateCardPreview();
+                });
+            });
+
+            // Champs texte en temps réel
+            document.getElementById('recipientName').addEventListener('input', (e) => {
+                state.recipientName = e.target.value;
+                updateCardPreview();
+            });
+            document.getElementById('senderName').addEventListener('input', (e) => {
+                state.senderName = e.target.value;
+                updateCardPreview();
+            });
+            document.getElementById('customWish').addEventListener('input', (e) => {
+                state.customWish = e.target.value;
+                updateCardPreview();
+            });
+
+            // Boutons d'action
+            document.getElementById('btnGenerateAI').addEventListener('click', generateWithGemini);
+            document.getElementById('btnRegenerate').addEventListener('click', () => {
+                applyTemplateVariant(true);
+                showToast("Autre variante appliquée !");
+            });
+            document.getElementById('btnCopy').addEventListener('click', copyText);
+            document.getElementById('btnWhatsApp').addEventListener('click', shareWhatsApp);
+            document.getElementById('btnEmail').addEventListener('click', shareEmail);
+            document.getElementById('btnDownloadPNG').addEventListener('click', downloadCardPNG);
+        };
+    </script>
 </body>
 </html>
