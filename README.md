@@ -2,7 +2,7 @@
 
 Une petite application web en français pour composer, personnaliser et partager des cartes de vœux du Nouvel An.
 
-**Essayer le site :** [Générateur de Vœux 2027](https://louche237.github.io/generateur-de-voeux/)
+**Essayer le site :** [Générateur de Vœux 2027](https://voeux-2027-iota.vercel.app)
 
 ## Utilisation
 
