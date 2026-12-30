@@ -4,7 +4,7 @@ Une petite application web en français pour composer, personnaliser et partager
 
 **Essayer le site :** [Générateur de Vœux 2027](https://generateur-de-voeux.vercel.app/)
 
-**pour vérifier le nombre de clic et de génération de carte:** (https://lelouche.goatcounter.com/count).
+**pour vérifier le nombre de clic et de génération de carte:** (https://lelouche.goatcounter.com).
 
 ## Utilisation
 
