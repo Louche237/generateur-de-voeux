@@ -1,2 +1,9 @@
-# generateur-de-voeux
-Générateur de Vœux 2027 — cartes et messages personnalisés
+# Générateur de Vœux 2027
+
+Une petite application web en français pour composer, personnaliser et partager des cartes de vœux du Nouvel An.
+
+## Utilisation
+
+Ouvrez `index.html` dans un navigateur. Choisissez un destinataire, un ton et un thème, puis personnalisez les noms et le message. L’application fonctionne sans installation ni clé API.
+
+Les actions disponibles permettent de générer une variante, copier le texte, ouvrir un partage WhatsApp ou e-mail, et télécharger la carte en PNG.
