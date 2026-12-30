@@ -3,16 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Générateur de Vœux 2027 — Sur-Mesure & Élégant</title>
-    <!-- Tailwind CSS -->
+    <title>Générateur de Vœux 2027 — Sur-Mesure &amp; Élégant</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='32' fill='%232c3fb0'/><text x='32' y='33' font-family='Arial, sans-serif' font-size='30' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>GV</text></svg>">
+
     <style>
 :root{--table:#e3e6ee;--paper:#fff;--ink:#1c2348;--soft:#5b6180;--line:#cdd1de;--cobalt:#2c3fb0}
 body{font-family:Figtree,system-ui,sans-serif;background:var(--table);color:var(--ink)}
@@ -52,10 +50,12 @@ button:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
 .message:focus{outline:1px dashed var(--a)}
 .share{display:grid;grid-template-columns:repeat(auto-fit,minmax(7rem,1fr));gap:.5rem;width:100%;max-width:31rem}
 #loadingOverlay{background:#0009;color:#fff}
+.hidden{display:none!important}.grid{display:grid}.gap-2{gap:.5rem}.gap-4{gap:1rem}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.relative{position:relative}.absolute{position:absolute}.inset-0{inset:0}.flex{display:flex}.items-center{align-items:center}.justify-center{justify-content:center}.z-20{z-index:20}.z-50{z-index:50}
+.rounded{border-radius:.25rem}.fixed{position:fixed}.text-lg{font-size:1.125rem}.text-2xl{font-size:1.5rem}.text-sm{font-size:.875rem}.italic{font-style:italic}.opacity-70{opacity:.7}.mt-3{margin-top:.75rem}.mb-3{margin-bottom:.75rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
 @media(max-width:480px){.card{padding:4.5rem 2rem 2.25rem}.wrap{padding:1rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-/* Responsive */
 .studio>*,.share,.card{min-width:0}
 .card{overflow-wrap:anywhere}
 .field input{font-size:16px}
@@ -81,7 +81,7 @@ body .chip,body .btn{min-height:44px}
 .panel .grid-cols-2{grid-template-columns:1fr}
 .card{padding-left:1.35rem;padding-right:1.35rem}
 }
-</style>
+    </style>
 </head>
 <body>
 <div id="toast" role="status" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 transition-all duration-300 pointer-events-none"><div class="flex items-center gap-3 px-5 py-3 rounded" style="background:#1c2348;color:#fff"><i id="toastIcon"></i><span id="toastMessage"></span></div></div>
@@ -90,7 +90,7 @@ body .chip,body .btn{min-height:44px}
 <main class="studio">
 <section class="panel">
 <div><h2>Pour qui ?</h2><div id="recipientOptions" class="chips"><button type="button" data-value="Famille" class="option-btn chip">Famille</button><button type="button" data-value="Amis" class="option-btn chip">Amis</button><button type="button" data-value="Collègues/Partenaires" class="option-btn chip">Collègues</button><button type="button" data-value="Clients" class="option-btn chip">Clients</button><button type="button" data-value="Amour/Partenaire" class="option-btn chip">Amour / Partenaire</button></div></div>
-<div><h2>Sur quel ton ?</h2><div id="toneOptions" class="chips"><button type="button" data-value="Chaleureux" class="pill-btn chip">Chaleureux</button><button type="button" data-value="Professionnel" class="pill-btn chip">Professionnel</button><button type="button" data-value="Humoristique" class="pill-btn chip">Humoristique</button><button type="button" data-value="Inspirant/Poétique" class="pill-btn chip">Inspirant et Poétique</button><button type="button" data-value="Court & Simple" class="pill-btn chip">Court & Simple</button></div></div>
+<div><h2>Sur quel ton ?</h2><div id="toneOptions" class="chips"><button type="button" data-value="Chaleureux" class="pill-btn chip">Chaleureux</button><button type="button" data-value="Professionnel" class="pill-btn chip">Professionnel</button><button type="button" data-value="Humoristique" class="pill-btn chip">Humoristique</button><button type="button" data-value="Inspirant/Poétique" class="pill-btn chip">Inspirant et Poétique</button><button type="button" data-value="Court &amp; Simple" class="pill-btn chip">Court &amp; Simple</button></div></div>
 <div class="grid grid-cols-2 gap-4"><div class="field"><label for="recipientName">Destinataire</label><input id="recipientName" type="text" placeholder="Marie"></div><div class="field"><label for="senderName">Votre nom</label><input id="senderName" type="text" placeholder="Paul"></div></div>
 <div class="field"><label for="customWish">Un mot en plus (facultatif)</label><input id="customWish" type="text" placeholder="Bon courage pour ton nouveau projet !"></div>
 <div><h2>Couleur de la carte</h2><div id="themeOptions" class="chips"><button type="button" data-theme="theme-gold-midnight" class="theme-btn chip"><span class="dot" style="background:#131a3a"></span>Or et minuit</button><button type="button" data-theme="theme-champagne-ivory" class="theme-btn chip"><span class="dot" style="background:#efe3c2"></span>Champagne</button><button type="button" data-theme="theme-emerald-festive" class="theme-btn chip"><span class="dot" style="background:#0b4535"></span>Émeraude</button><button type="button" data-theme="theme-velvet-red" class="theme-btn chip"><span class="dot" style="background:#6b1322"></span>Velours</button></div></div>
@@ -114,9 +114,6 @@ body .chip,body .btn{min-height:44px}
 <canvas id="exportCanvas" width="1200" height="800" class="hidden"></canvas>
 
     <script>
-        /* =====================================================================
-         * 1. ÉTAT DE L'APPLICATION & DONNÉES
-         * ===================================================================== */
         const state = {
             recipient: 'Famille',
             tone: 'Chaleureux',
@@ -127,7 +124,6 @@ body .chip,body .btn{min-height:44px}
             variantIndex: 0
         };
 
-        // Bibliothèque riche de messages de secours (pour un fonctionnement 100% hors-ligne / instantané)
         const wishTemplates = {
             'Famille': {
                 'Chaleureux': [
@@ -249,9 +245,6 @@ body .chip,body .btn{min-height:44px}
             'Amour/Partenaire': 'Avec tout mon amour'
         };
 
-        /* =====================================================================
-         * 2. GESTION DES STYLES DES BOUTONS & SÉLECTIONS
-         * ===================================================================== */
         function updateButtonStyles() {
             document.querySelectorAll('.chip').forEach(btn => {
                 const on = btn.dataset.theme ? btn.dataset.theme === state.theme
@@ -265,7 +258,6 @@ body .chip,body .btn{min-height:44px}
             const card = document.getElementById('greetingCard');
             card.className = `${state.theme} card`;
 
-            // Salutation
             const salutationEl = document.getElementById('cardSalutation');
             if (state.recipientName.trim()) {
                 const prefix = state.recipient === 'Amour/Partenaire' ? 'Mon amour, ' : 'Cher(e) ';
@@ -281,11 +273,9 @@ body .chip,body .btn{min-height:44px}
                 salutationEl.textContent = defaults[state.recipient] || 'Chers proches,';
             }
 
-            // Mot personnalisé
             const customWishEl = document.getElementById('cardCustomWish');
             customWishEl.textContent = state.customWish.trim() ? `« ${state.customWish.trim()} »` : '';
 
-            // Signature
             const sigEl = document.getElementById('cardSignature');
             sigEl.textContent = state.senderName.trim() || signatureLabels[state.recipient] || 'Avec amitié';
         }
@@ -300,9 +290,6 @@ body .chip,body .btn{min-height:44px}
             document.getElementById('cardMessage').textContent = list[state.variantIndex];
         }
 
-        /* =====================================================================
-         * 3. GÉNÉRATION INTELLIGENTE VIA GEMINI API (avec fallback instantané)
-         * ===================================================================== */
         async function generateWithGemini() {
             const overlay = document.getElementById('loadingOverlay');
             const messageEl = document.getElementById('cardMessage');
@@ -339,7 +326,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                     throw new Error('Empty text');
                 }
             } catch (err) {
-                // Fallback élégant vers nos variantes locales si pas de clé API / hors ligne
                 applyTemplateVariant(true);
                 showToast("Nouvelle variante élégante générée !", "fa-solid fa-sparkles");
             } finally {
@@ -347,9 +333,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             }
         }
 
-        /* =====================================================================
-         * 4. COPIE, PARTAGE & EXPORT PNG (HTML5 CANVAS)
-         * ===================================================================== */
         function getFullText() {
             const salutation = document.getElementById('cardSalutation').textContent;
             const message = document.getElementById('cardMessage').textContent.trim();
@@ -415,7 +398,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             const W = canvas.width;
             const H = canvas.height;
 
-            // Palettes correspondantes aux thèmes
             const palettes = {
                 'theme-gold-midnight': { bg1: '#0b1120', bg2: '#172038', text: '#fef3c7', accent: '#e5c158', border: 'rgba(229,193,88,0.45)' },
                 'theme-champagne-ivory': { bg1: '#fdfbf7', bg2: '#ece2cb', text: '#2c2416', accent: '#9a7428', border: 'rgba(154,116,40,0.4)' },
@@ -424,21 +406,18 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             };
             const p = palettes[state.theme] || palettes['theme-gold-midnight'];
 
-            // Fond dégradé
             const grad = ctx.createLinearGradient(0, 0, W, H);
             grad.addColorStop(0, p.bg1);
             grad.addColorStop(1, p.bg2);
             ctx.fillStyle = grad;
             ctx.fillRect(0, 0, W, H);
 
-            // Cadre décoratif
             ctx.strokeStyle = p.border;
             ctx.lineWidth = 4;
             ctx.strokeRect(42, 42, W - 84, H - 84);
             ctx.lineWidth = 1.5;
             ctx.strokeRect(56, 56, W - 112, H - 112);
 
-            // Petites étoiles décoratives
             ctx.fillStyle = p.accent;
             const stars = [[110, 110, 10], [W - 110, 110, 10], [110, H - 110, 8], [W - 110, H - 110, 8], [260, 140, 5], [W - 260, H - 140, 5]];
             stars.forEach(([sx, sy, r]) => {
@@ -448,26 +427,20 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             });
 
             ctx.textAlign = 'center';
-
-            // Badge
             ctx.fillStyle = p.accent;
             ctx.font = '600 20px Figtree, sans-serif';
             ctx.fillText('M E I L L E U R S   V Œ U X', W / 2, 130);
 
-            // Année 2027
             ctx.font = 'bold 112px "Bodoni Moda", Georgia, serif';
             ctx.fillText('2027', W / 2, 240);
 
-            // Salutation
             ctx.fillStyle = p.text;
             ctx.font = 'italic 34px "Bodoni Moda", Georgia, serif';
             ctx.fillText(document.getElementById('cardSalutation').textContent, W / 2, 310);
 
-            // Message principal
             ctx.font = '300 28px Figtree, sans-serif';
             wrapCanvasText(ctx, document.getElementById('cardMessage').textContent.trim(), W / 2, 460, W - 260, 44);
 
-            // Mot personnalisé
             const customWish = document.getElementById('cardCustomWish').textContent.trim();
             if (customWish) {
                 ctx.fillStyle = p.accent;
@@ -475,7 +448,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                 ctx.fillText(customWish, W / 2, 600);
             }
 
-            // Signature
             ctx.fillStyle = p.text;
             ctx.globalAlpha = 0.7;
             ctx.font = '500 18px Figtree, sans-serif';
@@ -485,7 +457,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             ctx.font = '600 36px "Bodoni Moda", Georgia, serif';
             ctx.fillText(document.getElementById('cardSignature').textContent, W / 2, 715);
 
-            // Téléchargement
             const link = document.createElement('a');
             link.download = `voeux-2027-${(state.recipientName || state.recipient).toLowerCase().replace(/[^a-z0-9]/g, '-')}.png`;
             link.href = canvas.toDataURL('image/png');
@@ -493,9 +464,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             showToast("Carte de vœux PNG téléchargée !");
         }
 
-        /* =====================================================================
-         * 5. TOAST NOTIFICATION
-         * ===================================================================== */
         let toastTimer;
         function showToast(message, iconClass = "fa-solid fa-circle-check") {
             const toast = document.getElementById('toast');
@@ -508,14 +476,10 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             }, 3000);
         }
 
-        /* =====================================================================
-         * 7. INITIALISATION & ÉCOUTEURS D'ÉVÉNEMENTS
-         * ===================================================================== */
         window.onload = function () {
             updateButtonStyles();
             updateCardPreview();
 
-            // Destinataire
             document.querySelectorAll('#recipientOptions .option-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.recipient = btn.dataset.value;
@@ -525,7 +489,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                 });
             });
 
-            // Ton
             document.querySelectorAll('#toneOptions .pill-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.tone = btn.dataset.value;
@@ -534,7 +497,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                 });
             });
 
-            // Thème
             document.querySelectorAll('#themeOptions .theme-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     state.theme = btn.dataset.theme;
@@ -543,7 +505,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                 });
             });
 
-            // Champs texte en temps réel
             document.getElementById('recipientName').addEventListener('input', (e) => {
                 state.recipientName = e.target.value;
                 updateCardPreview();
@@ -557,7 +518,6 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
                 updateCardPreview();
             });
 
-            // Boutons d'action
             document.getElementById('btnGenerateAI').addEventListener('click', generateWithGemini);
             document.getElementById('btnRegenerate').addEventListener('click', () => {
                 applyTemplateVariant(true);
@@ -568,6 +528,23 @@ ${state.senderName ? `De la part de : ${state.senderName}` : ''}`;
             document.getElementById('btnEmail').addEventListener('click', shareEmail);
             document.getElementById('btnDownloadPNG').addEventListener('click', downloadCardPNG);
         };
+    </script>
+    <script data-goatcounter="https://lelouche.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+    <script>
+    const suivis = {
+        btnGenerateAI: 'generation',
+        btnRegenerate: 'variante',
+        btnCopy: 'carte-copiee',
+        btnWhatsApp: 'carte-whatsapp',
+        btnEmail: 'carte-email',
+        btnDownloadPNG: 'carte-image'
+    };
+    Object.entries(suivis).forEach(([id, nom]) => {
+        document.getElementById(id).addEventListener('click', () => {
+        window.goatcounter?.count?.({ path: nom, title: nom, event: true });
+        });
+    });
     </script>
 </body>
 </html>
