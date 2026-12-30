@@ -2,6 +2,8 @@
 
 Une petite application web en français pour composer, personnaliser et partager des cartes de vœux du Nouvel An.
 
+**Essayer le site :** [Générateur de Vœux 2027](https://louche237.github.io/generateur-de-voeux/)
+
 ## Utilisation
 
 Ouvrez `index.html` dans un navigateur. Choisissez un destinataire, un ton et un thème, puis personnalisez les noms et le message. L’application fonctionne sans installation ni clé API.
