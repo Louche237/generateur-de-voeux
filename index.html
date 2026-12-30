@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Générateur de Vœux 2027 — Sur-Mesure & Élégant</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -54,6 +54,33 @@ button:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
 #loadingOverlay{background:#0009;color:#fff}
 @media(max-width:480px){.card{padding:4.5rem 2rem 2.25rem}.wrap{padding:1rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Responsive */
+.studio>*,.share,.card{min-width:0}
+.card{overflow-wrap:anywhere}
+.field input{font-size:16px}
+body .chip,body .btn{min-height:44px}
+.field input{min-height:44px}
+.wrap{padding-left:max(1rem,env(safe-area-inset-left));padding-right:max(1rem,env(safe-area-inset-right));padding-bottom:max(1.5rem,env(safe-area-inset-bottom))}
+@media(min-width:600px) and (max-width:959px){.panel{width:100%;max-width:38rem;justify-self:center}}
+@media(min-width:960px){.preview{position:static}}
+@media(min-width:960px) and (min-height:900px){.preview{position:sticky}}
+@media(max-width:599px){
+.studio{gap:1.5rem;padding-top:1.25rem}
+.top h1{font-size:1.6rem}
+.panel{padding:1.25rem}
+.card{min-height:0;padding:4rem 1.75rem 2.25rem}
+.card::before{inset:.6rem}.card::after{inset:.95rem}
+.year{font-size:clamp(4rem,24vw,6rem)}
+.message{font-size:1rem;line-height:1.6}
+.share{grid-template-columns:1fr 1fr}
+#toast{left:1rem;right:1rem;bottom:max(1rem,env(safe-area-inset-bottom))}
+}
+@media(max-width:359px){
+#recipientName,#senderName{min-width:0}
+.panel .grid-cols-2{grid-template-columns:1fr}
+.card{padding-left:1.35rem;padding-right:1.35rem}
+}
 </style>
 </head>
 <body>
